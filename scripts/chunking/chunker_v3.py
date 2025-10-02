@@ -77,6 +77,12 @@ def split(text: str, meta: dict) -> list[Chunk]:
         items = [s.strip() for s in text.strip().split("\n---\n") if s.strip()]
     elif rule.strategy in ("blank_line",):
         items = [b.strip() for b in text.strip().split("\n\n") if b.strip()]
+    elif rule.strategy == "split_on_rows":
+        # For CSV data, split by newlines (each row is already formatted)
+        # Keep each row as a separate item for chunking
+        items = [row.strip() for row in text.strip().split("\n") if row.strip()]
+        # Filter out separator lines (e.g., "---")
+        items = [row for row in items if row != "---"]
     else:
         raise ValueError(f"Unsupported strategy: {rule.strategy}")
 
