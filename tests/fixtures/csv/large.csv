@@ -1,0 +1,21 @@
+Product ID,Product Name,Category,Price,Stock,Supplier,Description,Rating
+P001,Laptop Pro 15,Electronics,1299.99,45,TechCorp,High-performance laptop with 16GB RAM and 512GB SSD,4.5
+P002,Wireless Mouse,Accessories,29.99,150,MouseTech,Ergonomic wireless mouse with 3-year battery life,4.2
+P003,USB-C Hub,Accessories,49.99,80,ConnectPro,7-in-1 USB-C hub with HDMI and SD card reader,4.3
+P004,Monitor 27inch,Electronics,399.99,30,DisplayMax,4K UHD monitor with HDR support and adjustable stand,4.6
+P005,Mechanical Keyboard,Accessories,89.99,65,KeyMaster,RGB backlit mechanical keyboard with blue switches,4.4
+P006,Webcam HD,Electronics,79.99,120,CamTech,1080p HD webcam with auto-focus and noise cancellation,4.1
+P007,Desk Lamp LED,Office,39.99,200,LightWorks,Adjustable LED desk lamp with touch control,4.0
+P008,Standing Desk,Furniture,599.99,25,DeskPro,Electric height-adjustable standing desk,4.7
+P009,Office Chair,Furniture,349.99,40,SeatComfort,Ergonomic office chair with lumbar support,4.5
+P010,Headphones BT,Audio,199.99,90,SoundWave,Noise-cancelling Bluetooth headphones,4.6
+P011,External SSD 1TB,Storage,149.99,70,StoreFast,Portable SSD with USB 3.2 Gen2 interface,4.4
+P012,Graphics Tablet,Creative,299.99,35,DrawTech,Professional graphics tablet with 8192 pressure levels,4.3
+P013,Smartphone Stand,Accessories,19.99,250,HoldIt,Adjustable aluminum smartphone stand,4.1
+P014,Cable Organizer,Accessories,14.99,300,TidyTech,Silicone cable management system,3.9
+P015,Power Strip Smart,Electronics,69.99,110,PowerSmart,WiFi-enabled smart power strip with app control,4.2
+P016,Laptop Bag,Accessories,59.99,85,CarryOn,Water-resistant laptop bag with multiple compartments,4.3
+P017,Mouse Pad Large,Accessories,24.99,180,PadPro,Extended gaming mouse pad with stitched edges,4.0
+P018,USB Flash Drive 128GB,Storage,34.99,220,FlashStore,High-speed USB 3.1 flash drive,4.1
+P019,Printer Wireless,Office,249.99,50,PrintMaster,All-in-one wireless printer with scanner,4.0
+P020,Paper Shredder,Office,89.99,60,ShredIt,Cross-cut paper shredder with 6-sheet capacity,3.8
